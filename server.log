@@ -1,0 +1,34 @@
+2026-12-11 08:55:14,471 [INFO] Server started on 0.0.0.0:5000 (clients connect to 192.168.1.4:5000)
+2026-12-11 08:56:10,565 [INFO] Server started on 0.0.0.0:5000 (clients connect to 192.168.1.4:5000)
+2026-12-11 08:56:21,700 [INFO] Connected: ('127.0.0.1', 49234)
+2026-12-11 08:56:34,917 [INFO] Connected: ('127.0.0.1', 49254)
+2026-12-11 08:56:39,670 [INFO] Connected: ('127.0.0.1', 49256)
+2026-12-11 08:56:54,621 [INFO] Login: adham
+2026-12-11 08:57:06,260 [WARNING] Login rejected (duplicate username): adham
+2026-12-11 08:57:15,179 [INFO] Login: Adham
+2026-12-11 08:57:45,004 [INFO] Login: adam
+2026-12-11 08:58:12,144 [INFO] Public message from adam
+2026-12-11 08:58:36,818 [INFO] Public message from adam
+2026-12-11 08:58:46,210 [WARNING] Invalid request from ('127.0.0.1', 49256): 'gg' (ERROR|Unknown command)
+2026-12-11 08:59:09,017 [WARNING] Invalid request from ('127.0.0.1', 49234): 'list files' (ERROR|Unknown command)
+2026-12-11 08:59:12,830 [INFO] File list requested by adham
+2026-12-11 08:59:58,530 [INFO] File list requested by adham
+2026-12-11 09:00:16,690 [INFO] Download started: adham downloads download_me.txt (0 bytes, SHA-256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+2026-12-11 09:00:16,693 [INFO] Download verified by adham: download_me.txt (SHA-256 match)
+2026-12-11 09:02:19,829 [INFO] Users list requested by Adham
+2026-12-11 09:02:46,006 [WARNING] Invalid request from ('127.0.0.1', 49256): 'hello' (ERROR|Unknown command)
+2026-12-11 09:02:52,260 [INFO] Public message from adam
+2026-12-11 09:03:11,579 [INFO] Private message: adam -> Adham
+2026-12-11 09:03:54,047 [INFO] Public message from adam
+2026-12-11 09:04:06,129 [INFO] Public message from adam
+2026-12-11 09:04:39,241 [INFO] Command executed: adam ran TIME
+2026-12-11 09:05:00,612 [INFO] Command executed: adam ran HOSTNAME
+2026-12-11 09:05:18,257 [WARNING] Invalid request from ('127.0.0.1', 49256): 'run_server_info' (ERROR|Unknown command)
+2026-12-11 09:05:23,753 [WARNING] Invalid request from ('127.0.0.1', 49256): 'server_info' (ERROR|Unknown command)
+2026-12-11 09:05:28,299 [INFO] Command executed: adam ran SERVER_INFO
+2026-12-11 09:05:52,022 [INFO] Connection closed from ('127.0.0.1', 49256): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-11 09:05:52,023 [INFO] Connection lost: adam
+2026-12-11 09:05:52,023 [INFO] Disconnected: ('127.0.0.1', 49256)
+2026-12-11 09:05:52,943 [INFO] Connection closed from ('127.0.0.1', 49234): [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-11 09:05:52,943 [INFO] Connection lost: adham
+2026-12-11 09:05:52,944 [INFO] Disconnected: ('127.0.0.1', 49234)
